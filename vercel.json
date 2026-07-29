@@ -1,8 +1,36 @@
 {
   "rewrites": [
     {
-      "source": "/api/:path*",
-      "destination": "http://3.37.128.106:8000/:path*"
+      "source": "/tickets/:match*",
+      "destination": "http://3.37.128.106:8000/tickets/:match*"
+    },
+    {
+      "source": "/dashboard/:match*",
+      "destination": "http://3.37.128.106:8000/dashboard/:match*"
+    },
+    {
+      "source": "/inventory/:match*",
+      "destination": "http://3.37.128.106:8000/inventory/:match*"
+    },
+    {
+      "source": "/reports/:match*",
+      "destination": "http://3.37.128.106:8000/reports/:match*"
+    },
+    {
+      "source": "/audit/:match*",
+      "destination": "http://3.37.128.106:8000/audit/:match*"
+    },
+    {
+      "source": "/chat/:match*",
+      "destination": "http://3.37.128.106:8000/chat/:match*"
+    },
+    {
+      "source": "/approval/:match*",
+      "destination": "http://3.37.128.106:8000/approval/:match*"
+    },
+    {
+      "source": "/events/:match*",
+      "destination": "http://3.37.128.106:8000/events/:match*"
     }
   ]
 }
