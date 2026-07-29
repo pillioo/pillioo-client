@@ -1,8 +1,13 @@
 {
-    "rewrites": [
-        {
-            "source": "/(.*)",
-            "destination": "/index.html"
-        }
-    ]
+  "rewrites": [
+    { "source": "/tickets/:path*", "destination": "http://3.37.128.106:8000/tickets/:path*" },
+    { "source": "/dashboard/:path*", "destination": "http://3.37.128.106:8000/dashboard/:path*" },
+    { "source": "/inventory/:path*", "destination": "http://3.37.128.106:8000/inventory/:path*" },
+    { "source": "/reports/:path*", "destination": "http://3.37.128.106:8000/reports/:path*" },
+    { "source": "/audit/:path*", "destination": "http://3.37.128.106:8000/audit/:path*" },
+    { "source": "/chat/:path*", "destination": "http://3.37.128.106:8000/chat/:path*" },
+    { "source": "/approval/:path*", "destination": "http://3.37.128.106:8000/approval/:path*" },
+    { "source": "/events/:path*", "destination": "http://3.37.128.106:8000/events/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }
