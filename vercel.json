@@ -1,8 +1,68 @@
 {
   "rewrites": [
     {
-      "source": "/api/:path*",
-      "destination": "http://3.37.128.106:8000/:path*"
+      "source": "/tickets",
+      "destination": "http://3.37.128.106:8000/tickets"
+    },
+    {
+      "source": "/tickets/:match*",
+      "destination": "http://3.37.128.106:8000/tickets/:match*"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "http://3.37.128.106:8000/dashboard"
+    },
+    {
+      "source": "/dashboard/:match*",
+      "destination": "http://3.37.128.106:8000/dashboard/:match*"
+    },
+    {
+      "source": "/inventory",
+      "destination": "http://3.37.128.106:8000/inventory"
+    },
+    {
+      "source": "/inventory/:match*",
+      "destination": "http://3.37.128.106:8000/inventory/:match*"
+    },
+    {
+      "source": "/reports",
+      "destination": "http://3.37.128.106:8000/reports"
+    },
+    {
+      "source": "/reports/:match*",
+      "destination": "http://3.37.128.106:8000/reports/:match*"
+    },
+    {
+      "source": "/audit",
+      "destination": "http://3.37.128.106:8000/audit"
+    },
+    {
+      "source": "/audit/:match*",
+      "destination": "http://3.37.128.106:8000/audit/:match*"
+    },
+    {
+      "source": "/chat",
+      "destination": "http://3.37.128.106:8000/chat"
+    },
+    {
+      "source": "/chat/:match*",
+      "destination": "http://3.37.128.106:8000/chat/:match*"
+    },
+    {
+      "source": "/approval",
+      "destination": "http://3.37.128.106:8000/approval"
+    },
+    {
+      "source": "/approval/:match*",
+      "destination": "http://3.37.128.106:8000/approval/:match*"
+    },
+    {
+      "source": "/events",
+      "destination": "http://3.37.128.106:8000/events"
+    },
+    {
+      "source": "/events/:match*",
+      "destination": "http://3.37.128.106:8000/events/:match*"
     }
   ]
 }
